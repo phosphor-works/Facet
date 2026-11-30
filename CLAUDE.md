@@ -26,7 +26,7 @@ instance and deep links. It knows nothing about any one app.
 
 ### State
 
-The repository has no code yet. Facet grows out of PlasmaZones' settings app (`plasmazones/src/settings`) and
+The repository has no code yet. Facet grows out of PlasmaZones' settings app (`settings/src`) and
 `phosphor-control` in phosphor-libs, in phase 2 of the Phosphor Split Plan. It leaves PlasmaZones in phase 6c,
 after phase 2 step 5 splits the settings app into the host, the placement module and the PlasmaZones module.
 
